@@ -134,11 +134,11 @@
     },
     {
       "name": "deep-model-router",
-      "description": "Deterministic model/effort/review router for Claude Code, Codex, and Grok. Version 1.27.0 moves the gemini reviewer seat to Gemini 4 Neon, tier 2 on the review replay; the implementation replay reads tier 1, so the seat stays read-only (Gemini 4 Hydrogen retired).",
+      "description": "Deterministic model/effort/review router for Claude Code, Codex, and Grok. Version 1.27.1 moves the OpenAI frontier seat to GPT-6.3 Astra, scored on both replays; tier 3 stays a policy assignment, and no route moves except by the model id.",
       "source": {
         "source": "url",
         "url": "https://github.com/Sungmin-Cho/deep-model-router.git",
-        "sha": "644e9e4dfb661bde5d95066945123daba1e6609e"
+        "sha": "ce377adf261bd7f6c34de029fb0e3f6108a76f32"
       },
       "policy": {
         "installation": "INSTALLED_BY_DEFAULT",
