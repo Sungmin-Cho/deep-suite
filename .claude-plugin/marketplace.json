@@ -103,11 +103,11 @@
     },
     {
       "name": "deep-model-router",
-      "description": "Deterministic model/effort/review router for Claude Code, Codex, and Grok. Version 1.27.1 moves the OpenAI frontier seat to GPT-6.3 Astra, scored on both replays; tier 3 stays a policy assignment, and no route moves except by the model id.",
+      "description": "Deterministic model/effort/review router for Claude Code, Codex, and Grok. Version 1.27.2 moves the Claude senior and balanced seats to Claude Opus 5.6 and Claude Sonnet 5.6, scored on both replays; both stay tier 2 by the method's gate, and no route moves except by the model id.",
       "source": {
         "source": "url",
         "url": "https://github.com/Sungmin-Cho/deep-model-router.git",
-        "sha": "ce377adf261bd7f6c34de029fb0e3f6108a76f32"
+        "sha": "febeff0e7d981903b25ac6da6eb358a06a5396ad"
       }
     }
   ]
