@@ -103,11 +103,11 @@
     },
     {
       "name": "deep-model-router",
-      "description": "Deterministic model/effort/review router for Claude Code, Codex, and Grok. Version 1.27.2 moves the Claude senior and balanced seats to Claude Opus 5.6 and Claude Sonnet 5.6, scored on both replays; both stay tier 2 by the method's gate, and no route moves except by the model id.",
+      "description": "Deterministic model/effort/review router for Claude Code, Codex, and Grok. Version 1.27.3 keeps a user's allow-listed commands from taking a codex seat out of its sandbox (--ignore-rules), warns when a dispatch leaves the flag out, and documents what a worker loses; no model, tier or route changes.",
       "source": {
         "source": "url",
         "url": "https://github.com/Sungmin-Cho/deep-model-router.git",
-        "sha": "febeff0e7d981903b25ac6da6eb358a06a5396ad"
+        "sha": "9d2b5320cc30958465a7a8a78d1b2b917b16cd8d"
       }
     }
   ]
